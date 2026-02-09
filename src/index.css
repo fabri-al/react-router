@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#navbar {
+  display: flex;
+  justify-content: flex-end;
+  background-color: rgb(37, 37, 37);
+  gap: 5px;
+  height: 50px;
+}
+
+.link {
+
+  display: flex;
+  align-items: center;
+  color: white;
+  text-transform: capitalize;
+  text-decoration: none;
+  margin-right: 10px;
+
+}
+
+.link:hover {
+
+  color: aqua;
+  text-decoration: underline;
+}
+
+#shop {
+
+  position: absolute;
+}
+
+
+#prodotti {
+
+  display: flex;
+  justify-content: center;
+  margin-top: 5px;
+}
+
+#container {
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+align-items: stretch;
+
+}
+
+.card {
+
+  cursor: pointer;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  width: 40.5%;
+  margin-bottom: 100px;
+  padding: 10px;
+  margin-top: 3rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  background-color: rgb(240, 240, 240);
+  border-radius: 10px;
+  height: 40%;
+  width: 40%;
+}
+
+.product-image {
+
+  margin-top: 40px;
+  height: 400px;
+  width: 400px;
+  object-fit: contain;
+}
+
+.product-title {
+ 
+  text-align: center;
+  text-transform: uppercase;
+  margin-top: 40px;
+  font-size: 18px;
+  margin-bottom: 40px;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+.buttons {
+
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  gap: 15px;
+}
+
+button {
+
+  cursor: pointer;
+  color: white;
+  padding: 15px;
+  background-color: dodgerblue;
+  border: none;
+  outline: none;
+  margin-top: 10px;
+  border-radius: 5px;
+  font-size: 15px;
+
+}
+
+button:hover {
+
+  background-color: rgb(210, 210, 210);
+  color: black;
+
+}
+
+#prodotti {
+
+  margin-top: 15px;
+  text-transform: uppercase;
+}
+
+#cancella {
+
+  background-color: rgb(226, 43, 134);
+}
+
+#homepage{
+margin-top: 15px;
+  text-align: center;
+  font-size: 25px;
+}
+
+#p-home {
+
+  margin-top: 20px;
+}
+
+#chi-siamo{
+
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  text-transform: uppercase;
+  
+}
+
+.text-hover:hover{
+
+  cursor: pointer;
+  color: rgb(0, 132, 255);
+  text-decoration: underline;
+  
+}
