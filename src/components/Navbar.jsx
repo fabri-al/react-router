@@ -1,10 +1,19 @@
 import { NavLink } from "react-router-dom";
+import { useContext } from "react";
+import { usePreferences } from "../context/BudgetContext";
+
+
+
 
 function Navbar() {
 
+
+const { preferences, budgetFilter } = usePreferences();
+	
+	
     return <div id="navbar">
 
-
+<button>{budgetFilter()}</button>
         
         <br />
         <br />
