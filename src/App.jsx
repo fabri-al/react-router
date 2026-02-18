@@ -4,14 +4,11 @@ import Homepage from "./pages/Homepage"
 import Prodotti from "./pages/Prodotti"
 import Chi_siamo from "./pages/Chi_siamo"
 import DefaultLayout from "./layouts/DefaultLayout"
-import { BudgetProvider } from "./context/BudgetContext";
 
 function App() {
 
 
-  return <BudgetProvider>
-
-    <BrowserRouter>
+  return <BrowserRouter>
 
       <Routes>
 
@@ -23,8 +20,9 @@ function App() {
 
       </Routes>
 
+
     </BrowserRouter>
-  </BudgetProvider>
+  
 
 
 }
